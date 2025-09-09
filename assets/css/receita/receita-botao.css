@@ -1,0 +1,13 @@
+.receita__botao {
+    background-color: #8D0606;
+    border-radius: 5px;
+    border: none;
+    color: #FDFDFD;
+    padding: 0.55rem;
+    transition: all .1s ease-in-out;
+}
+
+.receita__botao:hover {
+    background: #620404;
+    cursor: pointer;
+}
